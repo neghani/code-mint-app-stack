@@ -1,0 +1,9 @@
+[submodule "code-mint-cli"]
+	path = code-mint-cli
+	url = https://github.com/neghani/code-mint-cli.git
+[submodule "code-mint-ai-app"]
+	path = code-mint-ai-app
+	url = https://github.com/neghani/code-mint-ai-app.git
+[submodule "code-ming-extension"]
+	path = code-ming-extension
+	url = https://github.com/neghani/code-ming-extension.git
